@@ -1,0 +1,16 @@
+{
+  "supports": {
+    "summary": true,
+    "experiences": true,
+    "education": true,
+    "skills": true
+  },
+  "limits": {
+    "experiences": 5,
+    "skills": 12,
+    "achievements_per_experience": 5
+  },
+  "layout": {
+    "density": "compact"
+  }
+}

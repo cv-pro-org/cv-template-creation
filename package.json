@@ -1,0 +1,13 @@
+{
+  "name": "cv-template-creation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate:previews": "node scripts/generate-previews.js"
+  },
+  "dependencies": {
+    "mustache": "^4.2.0",
+    "playwright": "^1.41.2"
+  }
+}

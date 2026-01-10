@@ -1,0 +1,8 @@
+{
+  "id": "classic-01",
+  "name": "Classic Pro",
+  "description": "CV classique avec colonne latérale",
+  "style": "classic",
+  "pages": 1,
+  "ats_friendly": true
+}
