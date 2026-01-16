@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Template 8 - Néo-Brutaliste</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&family=Syne:wght@400;700;800&display=swap');
+        
+        :root {
+            --yellow: #f4ff5e; /* Lime/Jaune Acide */
+            --blue: #2e3192;
+            --black: #000000;
+        }
+
+        body { 
+            font-family: 'Space Grotesk', sans-serif; 
+            background-color: #f0f0f0;
+            color: var(--black);
+            padding: 40px 20px;
+        }
+
+        h1, h2, h3, .syne { font-family: 'Syne', sans-serif; }
+
+        .cv-page {
+            width: 210mm;
+            min-height: 297mm;
+            background: white;
+            margin: 0 auto;
+            border: 4px solid var(--black);
+            
+            position: relative;
+            overflow: hidden;
+            padding: 60px;
+        }
+
+        /* Elements Brutalistes */
+        .brutal-card {
+            border: 3px solid var(--black);
+            
+            transition: transform 0.2s;
+            background: white;
+        }
+
+        .brutal-card:hover {
+            transform: translate(-2px, -2px);
+            
+        }
+
+        .badge-brutal {
+            background: var(--yellow);
+            border: 2px solid var(--black);
+            padding: 4px 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 12px;
+            display: inline-block;
+        }
+
+        .sidebar-title {
+            background: var(--black);
+            color: white;
+            padding: 8px 15px;
+            text-transform: uppercase;
+            font-weight: 800;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .exp-line {
+            border-left: 3px solid var(--black);
+            padding-left: 20px;
+            margin-left: 10px;
+            position: relative;
+        }
+
+        .exp-line::before {
+            content: "";
+            position: absolute;
+            left: -9px;
+            top: 0;
+            width: 15px;
+            height: 15px;
+            background: var(--yellow);
+            border: 3px solid var(--black);
+        }
+
+        @media print {
+            body { background: white; padding: 0; }
+            .cv-page { margin: 0;  border: 2px solid black; }
+        }
+    </style>
+</head>
+<body style="margin: 0; padding: 0;">
+
+    <div class="cv-page">
+        <!-- HEADER SECTION -->
+        <header class="grid grid-cols-12 gap-8 mb-16">
+            <div class="col-span-8">
+                <h1 class="text-7xl font-800 uppercase leading-none mb-4 italic tracking-tighter">
+                    Marc <span class="bg-[#f4ff5e] px-4">Duvivier</span>
+                </h1>
+                <p class="text-2xl font-700 uppercase tracking-widest text-blue-800">Architecte Solutions Cloud</p>
+                <div class="mt-8 flex gap-4">
+                    <div class="badge-brutal">Senior Expert</div>
+                    <div class="badge-brutal" style="background: #a5f3fc;">AWS Certified</div>
+                    <div class="badge-brutal" style="background: #fca5a5;">DevOps</div>
+                </div>
+            </div>
+            <div class="col-span-4">
+                <div class="brutal-card p-6 bg-white">
+                    <p class="font-800 text-sm mb-4 uppercase underline">Contact Me</p>
+                    <div class="space-y-2 text-sm font-medium">
+                        <p class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4"></i> m.duvivier@archi.fr</p>
+                        <p class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4"></i> +33 7 88 99 00 11</p>
+                        <p class="flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4"></i> Bordeaux, FR</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-12 gap-12">
+            <!-- COLONNE GAUCHE -->
+            <div class="col-span-4 space-y-12">
+                <section>
+                    <span class="sidebar-title">Mon Profil</span>
+                    <p class="text-sm leading-relaxed font-medium">
+                        Architecte de systèmes complexes spécialisé dans les environnements haute disponibilité. Expertise combinée en rigueur académique et transformation technologique internationale.
+                    </p>
+                </section>
+
+                <section>
+                    <span class="sidebar-title">Expertises</span>
+                    <div class="space-y-3">
+                        <div>
+                            <div class="flex justify-between text-xs font-800 uppercase mb-1">
+                                <span>Infrastructure AWS</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="h-4 w-full border-2 border-black p-0.5">
+                                <div class="h-full bg-black w-[95%]"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-800 uppercase mb-1">
+                                <span>Cyber-résilience</span>
+                                <span>88%</span>
+                            </div>
+                            <div class="h-4 w-full border-2 border-black p-0.5">
+                                <div class="h-full bg-black w-[88%]"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-800 uppercase mb-1">
+                                <span>FinOps</span>
+                                <span>92%</span>
+                            </div>
+                            <div class="h-4 w-full border-2 border-black p-0.5">
+                                <div class="h-full bg-black w-[92%]"></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <span class="sidebar-title">Éducation</span>
+                    <div class="space-y-6">
+                        <div class="brutal-card p-4">
+                            <p class="text-[10px] font-900 text-blue-700">2012</p>
+                            <p class="text-xs font-800 uppercase">Ingénieur Cyber</p>
+                            <p class="text-[10px] font-medium text-gray-500">Télécom ParisTech</p>
+                        </div>
+                        <div class="brutal-card p-4">
+                            <p class="text-[10px] font-900 text-blue-700">2009</p>
+                            <p class="text-xs font-800 uppercase">Prépa MP*</p>
+                            <p class="text-[10px] font-medium text-gray-500">Louis-le-Grand</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- COLONNE DROITE -->
+            <div class="col-span-8 space-y-10">
+                <section>
+                    <h2 class="text-4xl font-800 uppercase italic mb-8 border-b-4 border-black pb-2">Expériences</h2>
+                    
+                    <div class="space-y-12">
+                        <!-- Job 1 -->
+                        <div class="exp-line">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-2xl font-800 uppercase italic">Directeur Technique (CTO)</h3>
+                                <span class="bg-black text-white px-3 py-1 text-xs font-bold">2019 — PRÉSENT</span>
+                            </div>
+                            <p class="text-sm font-800 text-blue-800 uppercase mb-4">InnovaCloud Systems | Paris</p>
+                            <p class="text-sm font-medium mb-4">
+                                Direction du pôle technologique (45 ingénieurs). Responsable de la scalabilité d'une plateforme SaaS traitant 2M+ requêtes/min.
+                            </p>
+                            <ul class="text-xs font-bold space-y-2 uppercase">
+                                <li class="flex gap-2 items-center"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-800"></i> Migration AWS Lambda Serverless</li>
+                                <li class="flex gap-2 items-center"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-800"></i> Économie de 450k€/an (FinOps)</li>
+                                <li class="flex gap-2 items-center"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-800"></i> Automatisation DevSecOps totale</li>
+                            </ul>
+                        </div>
+
+                        <!-- Job 2 -->
+                        <div class="exp-line">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-2xl font-800 uppercase italic">Architecte Solutions Senior</h3>
+                                <span class="bg-black text-white px-3 py-1 text-xs font-bold">2014 — 2019</span>
+                            </div>
+                            <p class="text-sm font-800 text-blue-800 uppercase mb-4">Global Network Corp | Bordeaux</p>
+                            <p class="text-sm font-medium mb-4">
+                                Expert référent sur les architectures bancaires sécurisées. Conception de backbones multi-cloud résilients.
+                            </p>
+                            <ul class="text-xs font-bold space-y-2 uppercase">
+                                <li class="flex gap-2 items-center"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-800"></i> Système de paiement (99,99% dispo)</li>
+                                <li class="flex gap-2 items-center"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-800"></i> Certification ISO 27001 Europe</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="brutal-card p-8 bg-[#2e3192] text-white">
+                    <h2 class="text-2xl font-800 uppercase italic mb-4">Soft Skills</h2>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="border-2 border-white px-3 py-1 text-[10px] font-800 uppercase">Leadership</span>
+                        <span class="border-2 border-white px-3 py-1 text-[10px] font-800 uppercase">Communication</span>
+                        <span class="border-2 border-white px-3 py-1 text-[10px] font-800 uppercase">Pensée Analytique</span>
+                        <span class="border-2 border-white px-3 py-1 text-[10px] font-800 uppercase">Gestion de Crise</span>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <footer class="mt-16 flex justify-between items-center pt-8 border-t-4 border-black">
+            <p class="text-[10px] font-900 uppercase tracking-tighter">
+                Généré en 2026 <span class="mx-2">•</span> Portfolio ID: MD-882
+            </p>
+            <div class="flex gap-6">
+                <i data-lucide="github" class="w-5 h-5"></i>
+                <i data-lucide="linkedin" class="w-5 h-5"></i>
+                <i data-lucide="twitter" class="w-5 h-5"></i>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

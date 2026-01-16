@@ -1,0 +1,8 @@
+{
+  "id": "canadian-classic",
+  "name": "Canadian Classic",
+  "description": "CV canadien traditionnel en une colonne, clair et ATS-friendly",
+  "style": "classic",
+  "pages": 1,
+  "ats_friendly": true
+}

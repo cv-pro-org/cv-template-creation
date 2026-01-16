@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Template 7 - L'Architecte Suisse</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap');
+        
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #f0f0f0;
+            color: #000;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .cv-page {
+            width: 210mm;
+            min-height: 297mm;
+            background: #fff;
+            margin: 20px auto;
+            display: grid;
+            grid-template-columns: 80mm 1fr;
+            
+        }
+
+        .sidebar {
+            background-color: #000;
+            color: #fff;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .main-content {
+            padding: 60px 50px;
+        }
+
+        .section-title {
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.3em;
+            margin-bottom: 30px;
+            color: #666;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .section-title::after {
+            content: "";
+            height: 1px;
+            flex-grow: 1;
+            background: #eee;
+        }
+
+        .sidebar .section-title {
+            color: #999;
+        }
+
+        .sidebar .section-title::after {
+            background: #333;
+        }
+
+        .experience-card {
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .date-badge {
+            font-size: 11px;
+            font-weight: 700;
+            color: #000;
+            background: #f0f0f0;
+            padding: 4px 10px;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        .skill-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .progress-bar {
+            width: 60px;
+            height: 3px;
+            background: #333;
+            display: flex;
+            gap: 2px;
+        }
+
+        .progress-segment {
+            flex: 1;
+            background: #555;
+        }
+
+        .progress-segment.active {
+            background: #fff;
+        }
+
+        @media print {
+            body { background: white; }
+            .cv-page { margin: 0;  }
+        }
+    </style>
+</head>
+<body style="margin: 0; padding: 0;">
+
+    <div class="cv-page">
+        <!-- BARRE LATÉRALE (SIDEBAR) -->
+        <aside class="sidebar">
+            <div class="mb-20">
+                <h1 class="text-5xl font-900 leading-[0.9] tracking-tighter mb-6">MARC<br>DUVIVIER</h1>
+                <div class="h-1 w-12 bg-white mb-6"></div>
+                <p class="text-xs font-bold uppercase tracking-widest text-gray-400">Architecte Solutions Cloud</p>
+            </div>
+
+            <!-- CONTACT -->
+            <section class="mb-16">
+                <h2 class="section-title">Contact</h2>
+                <div class="space-y-4 text-sm font-light">
+                    <p class="flex items-center gap-3">
+                        <i data-lucide="mail" class="w-4 h-4 text-gray-500"></i>
+                        <span>m.duvivier@archi.fr</span>
+                    </p>
+                    <p class="flex items-center gap-3">
+                        <i data-lucide="phone" class="w-4 h-4 text-gray-500"></i>
+                        <span>+33 7 88 99 00 11</span>
+                    </p>
+                    <p class="flex items-center gap-3">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-gray-500"></i>
+                        <span>Bordeaux, France</span>
+                    </p>
+                </div>
+            </section>
+
+            <!-- COMPÉTENCES -->
+            <section class="mb-16">
+                <h2 class="section-title">Expertises</h2>
+                <div class="space-y-4">
+                    <div class="skill-item">
+                        <span class="text-xs uppercase font-bold tracking-wider">Cloud Infra</span>
+                        <div class="progress-bar">
+                            <div class="progress-segment active"></div>
+                            <div class="progress-segment active"></div>
+                            <div class="progress-segment active"></div>
+                            <div class="progress-segment active"></div>
+                            <div class="progress-segment"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="text-xs uppercase font-bold tracking-wider">Cybersécurité</span>
+                        <div class="progress-bar">
+                            <div class="progress-segment active"></div>
+                            <div class="progress-segment active"></div>
+                            <div class="progress-segment active"></div>
+                            <div class="progress-segment"></div>
+                            <div class="progress-segment"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="text-xs uppercase font-bold tracking-wider">FinOps</span>
+                        <div class="progress-bar">
+                            <div class="progress-segment active"></div>
+                            <div class="progress-segment active"></div>
+                            <div class="progress-segment active"></div>
+                            <div class="progress-segment active"></div>
+                            <div class="progress-segment"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="text-xs uppercase font-bold tracking-wider">Kubernetes</span>
+                        <div class="progress-bar">
+                            <div class="progress-segment active"></div>
+                            <div class="progress-segment active"></div>
+                            <div class="progress-segment active"></div>
+                            <div class="progress-segment active"></div>
+                            <div class="progress-segment active"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LANGUES -->
+            <section class="mb-16">
+                <h2 class="section-title">Langues</h2>
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center text-xs uppercase font-bold">
+                        <span>Anglais</span>
+                        <span class="text-gray-400">C2 / Natif</span>
+                    </div>
+                    <div class="flex justify-between items-center text-xs uppercase font-bold">
+                        <span>Allemand</span>
+                        <span class="text-gray-400">B2 / Pro</span>
+                    </div>
+                </div>
+            </section>
+
+            <div class="mt-auto">
+                <p class="text-[10px] text-gray-600 font-bold uppercase tracking-widest">© 2026 Portfolio</p>
+            </div>
+        </aside>
+
+        <!-- CONTENU PRINCIPAL -->
+        <main class="main-content">
+            <!-- PROFIL -->
+            <section class="mb-20">
+                <h2 class="section-title">Profil Professionnel</h2>
+                <p class="text-lg font-light leading-relaxed text-gray-800 text-justify">
+                    Architecte de systèmes complexes spécialisé dans les environnements haute disponibilité. Mon expertise combine une rigueur académique de haut niveau et une capacité éprouvée à piloter des transformations technologiques d'envergure internationale.
+                </p>
+            </section>
+
+            <!-- EXPÉRIENCES -->
+            <section class="mb-20">
+                <h2 class="section-title">Expériences</h2>
+                
+                <div class="space-y-12">
+                    <!-- Exp 1 -->
+                    <div class="experience-card">
+                        <span class="date-badge">2019 — Présent</span>
+                        <h3 class="text-2xl font-900 uppercase tracking-tighter mb-1">Directeur Technique (CTO)</h3>
+                        <p class="text-sm font-bold text-gray-400 uppercase mb-4">InnovaCloud Systems | Paris</p>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                            Direction stratégique du pôle technologique (45 ingénieurs). Responsable de la scalabilité d'une plateforme SaaS traitant 2M+ de requêtes par minute.
+                        </p>
+                        <ul class="grid grid-cols-1 gap-2 text-xs text-gray-500 font-medium">
+                            <li class="flex gap-3 items-start"><span class="w-1.5 h-1.5 bg-black mt-1.5 shrink-0"></span> Pilotage de la migration complète vers AWS Lambda/Serverless.</li>
+                            <li class="flex gap-3 items-start"><span class="w-1.5 h-1.5 bg-black mt-1.5 shrink-0"></span> Gouvernance FinOps réduisant les coûts OpEx de 450k€/an.</li>
+                            <li class="flex gap-3 items-start"><span class="w-1.5 h-1.5 bg-black mt-1.5 shrink-0"></span> Déploiement d'une stack DevSecOps automatisée (Audit continu).</li>
+                        </ul>
+                    </div>
+
+                    <!-- Exp 2 -->
+                    <div class="experience-card">
+                        <span class="date-badge">2014 — 2019</span>
+                        <h3 class="text-2xl font-900 uppercase tracking-tighter mb-1">Architecte Solutions Senior</h3>
+                        <p class="text-sm font-bold text-gray-400 uppercase mb-4">Global Network Corp | Bordeaux</p>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                            Expert référent sur les architectures bancaires sécurisées. Conception de backbones multi-cloud résilients aux pannes majeures.
+                        </p>
+                        <ul class="grid grid-cols-1 gap-2 text-xs text-gray-500 font-medium">
+                            <li class="flex gap-3 items-start"><span class="w-1.5 h-1.5 bg-black mt-1.5 shrink-0"></span> Architecture d'un système de paiement distribué (99,99% dispo).</li>
+                            <li class="flex gap-3 items-start"><span class="w-1.5 h-1.5 bg-black mt-1.5 shrink-0"></span> Lead technique certification ISO 27001 au niveau européen.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FORMATION -->
+            <section>
+                <h2 class="section-title">Formation</h2>
+                <div class="space-y-8">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h4 class="text-md font-800 uppercase">Diplôme d'Ingénieur Cybersécurité</h4>
+                            <p class="text-xs font-bold text-gray-400 uppercase">Télécom ParisTech</p>
+                        </div>
+                        <span class="text-xs font-900 text-black">2012</span>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h4 class="text-md font-800 uppercase">Classe Préparatoire MP*</h4>
+                            <p class="text-xs font-bold text-gray-400 uppercase">Lycée Louis-le-Grand</p>
+                        </div>
+                        <span class="text-xs font-900 text-black">2009</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Minimaliste Scandinave - Design Pro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,500&display=swap');
+        
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background: white; 
+            color: #1a1a1a;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .serif-quote {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        /* Simulation de page A4 pour la prévisualisation */
+        .cv-page {
+            width: 210mm;
+            min-height: 297mm;
+            background: white;
+            margin: 0 auto;
+            padding: 50px 60px;
+            
+            display: flex;
+            flex-direction: column;
+        }
+
+        .section-label {
+            font-size: 10px;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: #a0a0a0;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            display: block;
+        }
+
+        .dot-separator {
+            width: 4px;
+            height: 4px;
+            background: #d1d1d1;
+            border-radius: 50%;
+            margin: 0 15px;
+        }
+    </style>
+</head>
+<body style="margin: 0; padding: 0;">
+
+    <div class="cv-page">
+        <!-- En-tête : Focus Typographique -->
+        <header class="mb-6 flex justify-between items-end border-b border-gray-100 pb-8">
+            <div>
+                <h1 class="text-4xl font-light tracking-tighter uppercase mb-3">Sacha <span class="font-semibold text-gray-900">Martens</span></h1>
+                <p class="text-sm tracking-[0.3em] text-gray-400 uppercase font-medium">Architecte d'intérieur & Designer</p>
+            </div>
+            <div class="text-right text-[12px] text-gray-500 leading-relaxed uppercase tracking-wider">
+                <p>Stockholm, Suède</p>
+                <p>+46 70 123 45 67</p>
+                <p class="text-gray-900 font-semibold">sacha.m@nordicstudio.se</p>
+            </div>
+        </header>
+
+        <!-- Accroche / Profil -->
+        <section class="mb-10">
+            <p class="serif-quote text-3xl text-gray-700 leading-snug max-w-2xl italic">
+                "Concevoir des espaces où la lumière naturelle et la pureté des matériaux créent une harmonie durable entre l'homme et son environnement."
+            </p>
+        </section>
+
+        <!-- Grille de Contenu Principale -->
+        <div class="grid grid-cols-12 gap-16 flex-grow">
+            
+            <!-- Colonne de Gauche : Expertise & Formation -->
+            <div class="col-span-4 space-y-16">
+                <section>
+                    <span class="section-label">Expertise</span>
+                    <ul class="space-y-4 text-[13px] text-gray-600 font-medium">
+                        <li class="flex items-center">Conception Bioclimatique</li>
+                        <li class="flex items-center">Modélisation 3D (Revit, Rhino)</li>
+                        <li class="flex items-center">Sourcing Matériaux Durables</li>
+                        <li class="flex items-center">Design de Mobilier</li>
+                        <li class="flex items-center">Gestion de Projet A-Z</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <span class="section-label">Formation</span>
+                    <div class="space-y-10">
+                        <div>
+                            <p class="text-[13px] font-semibold text-gray-900 mb-1">Master Design Global</p>
+                            <p class="text-[12px] text-gray-500">KTH Royal Institute, Stockholm</p>
+                            <p class="text-[11px] text-gray-400 mt-1 uppercase font-bold tracking-widest">2016 — 2018</p>
+                        </div>
+                        <div>
+                            <p class="text-[13px] font-semibold text-gray-900 mb-1">Licence Design d'Espace</p>
+                            <p class="text-[12px] text-gray-500">École Boulle, Paris</p>
+                            <p class="text-[11px] text-gray-400 mt-1 uppercase font-bold tracking-widest">2013 — 2016</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <span class="section-label">Langues</span>
+                    <div class="text-[12px] text-gray-600 space-y-2">
+                        <p><span class="font-bold text-gray-900">Suédois</span> — Natif</p>
+                        <p><span class="font-bold text-gray-900">Anglais</span> — Bilingue (C2)</p>
+                        <p><span class="font-bold text-gray-900">Français</span> — Courant (C1)</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Colonne de Droite : Expériences détaillées -->
+            <div class="col-span-8">
+                <section>
+                    <span class="section-label">Expériences</span>
+                    <div class="space-y-12">
+                        <!-- Job 1 -->
+                        <div>
+                            <div class="flex justify-between items-baseline mb-4">
+                                <h3 class="text-lg font-semibold text-gray-900">Studio Nordique <span class="font-normal text-gray-400 mx-2">/</span> Senior Designer</h3>
+                                <span class="text-[11px] font-bold text-gray-400 tracking-widest uppercase">2020 — Présent</span>
+                            </div>
+                            <p class="text-[13px] text-gray-600 leading-relaxed mb-4 text-justify">
+                                Direction artistique de projets résidentiels de luxe. Coordination entre les artisans locaux et les exigences environnementales strictes du label "Nordic Swan".
+                            </p>
+                            <ul class="text-[12px] text-gray-500 space-y-2 list-none">
+                                <li class="flex gap-3"><span class="text-gray-900 font-bold">•</span> Réduction de 30% de l'empreinte carbone sur 5 projets majeurs.</li>
+                                <li class="flex gap-3"><span class="text-gray-900 font-bold">•</span> Management d'une équipe de 4 designers juniors.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Job 2 -->
+                        <div>
+                            <div class="flex justify-between items-baseline mb-4">
+                                <h3 class="text-lg font-semibold text-gray-900">Atelier Form <span class="font-normal text-gray-400 mx-2">/</span> Junior Architect</h3>
+                                <span class="text-[11px] font-bold text-gray-400 tracking-widest uppercase">2018 — 2020</span>
+                            </div>
+                            <p class="text-[13px] text-gray-600 leading-relaxed mb-4 text-justify">
+                                Collaboration sur des concours internationaux. Conception de structures modulaires pour des espaces de co-working urbains à forte densité.
+                            </p>
+                            <ul class="text-[12px] text-gray-500 space-y-2 list-none">
+                                <li class="flex gap-3"><span class="text-gray-900 font-bold">•</span> Lauréat du Prix "Young Designer" 2019 de la ville d'Oslo.</li>
+                                <li class="flex gap-3"><span class="text-gray-900 font-bold">•</span> Développement de prototypes de mobilier en bois recyclé.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Job 3 -->
+                        <div>
+                            <div class="flex justify-between items-baseline mb-4">
+                                <h3 class="text-lg font-semibold text-gray-900">Maison & Objet <span class="font-normal text-gray-400 mx-2">/</span> Stagiaire Design</h3>
+                                <span class="text-[11px] font-bold text-gray-400 tracking-widest uppercase">2017</span>
+                            </div>
+                            <p class="text-[13px] text-gray-600 leading-relaxed mb-4 text-justify">
+                                Assistance à la scénographie du salon pour le secteur "Sustainable Home". Analyse des tendances du marché et support logistique pour plus de 50 exposants internationaux.
+                            </p>
+                            <ul class="text-[12px] text-gray-500 space-y-2 list-none">
+                                <li class="flex gap-3"><span class="text-gray-900 font-bold">•</span> Veille créative sur l'innovation textile et les matériaux circulaires.</li>
+                                <li class="flex gap-3"><span class="text-gray-900 font-bold">•</span> Rédaction de rapports de synthèse sur les nouvelles habitudes de consommation.</li>
+                                <li class="flex gap-3"><span class="text-gray-900 font-bold">•</span> Optimisation de la signalétique pour améliorer les flux visiteurs (200k+).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <!-- Footer / Distinctions -->
+        <footer class="mt-auto pt-12 border-t border-gray-100 flex items-center justify-between">
+            <div class="flex items-center text-[11px] text-gray-400 uppercase tracking-widest font-bold">
+                <span>Distinctions</span>
+                <span class="dot-separator"></span>
+                <span class="text-gray-900 italic">Prix du Design Durable 2022</span>
+                <span class="dot-separator"></span>
+                <span class="text-gray-900">Bourse Fulbright</span>
+            </div>
+            <div class="text-[10px] text-gray-300">
+                Ref. NORDIC-2026-SM
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>

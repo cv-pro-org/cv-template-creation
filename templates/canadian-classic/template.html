@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - {{first_name}} {{last_name}}</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @media print {
+      body { margin: 0; padding: 0; }
+    }
+  </style>
+</head>
+<body style="margin: 0; padding: 0; background: white;">
+  <div class="max-w-4xl mx-auto bg-white p-12 pt-6" style="max-width: 210mm; min-height: 297mm;">
+    
+    <!-- Header Section -->
+    <header class="text-center mb-10">
+      <h1 class="text-5xl font-serif text-gray-800 mb-2">{{first_name}} {{last_name}}</h1>
+      <p class="text-sm tracking-widest text-gray-600 uppercase mb-4">{{title}}</p>
+      <p class="text-sm text-gray-600">
+        {{#phone}}{{phone}}{{/phone}}{{#phone}}{{#email}} | {{/email}}{{/phone}}{{#email}}{{email}}{{/email}}{{#location}}{{#email}} | {{/email}}{{#phone}}{{^email}} | {{/email}}{{/phone}}{{location}}{{/location}}{{#linkedin}}{{#location}} | {{/location}}{{#email}}{{^location}} | {{/location}}{{/email}}{{#phone}}{{^location}}{{^email}} | {{/email}}{{/location}}{{/phone}}{{linkedin}}{{/linkedin}}
+      </p>
+    </header>
+
+    {{#summary}}
+    <!-- Profile Summary -->
+    <div class="mb-8">
+      <div class="flex items-center mb-6">
+        <div class="flex-1 border-t border-gray-400"></div>
+        <h2 class="px-4 text-sm tracking-widest text-gray-800 uppercase font-semibold">Profile Summary</h2>
+        <div class="flex-1 border-t border-gray-400"></div>
+      </div>
+      <p class="text-gray-700 leading-relaxed">
+        {{summary}}
+      </p>
+    </div>
+    {{/summary}}
+
+    {{#qualities.0}}
+    <!-- Professional Skills -->
+    <div class="mb-8">
+      <div class="flex items-center mb-6">
+        <div class="flex-1 border-t border-gray-400"></div>
+        <h2 class="px-4 text-sm tracking-widest text-gray-800 uppercase font-semibold">Professional Skills</h2>
+        <div class="flex-1 border-t border-gray-400"></div>
+      </div>
+      <p class="text-gray-700 leading-relaxed">
+        {{#qualities}}{{.}}{{^last}} | {{/last}}{{/qualities}}
+      </p>
+    </div>
+    {{/qualities.0}}
+
+    {{#experiences.0}}
+    <!-- Work Experience -->
+    <div class="mb-8">
+      <div class="flex items-center mb-6">
+        <div class="flex-1 border-t border-gray-400"></div>
+        <h2 class="px-4 text-sm tracking-widest text-gray-800 uppercase font-semibold">Work Experience</h2>
+        <div class="flex-1 border-t border-gray-400"></div>
+      </div>
+
+      {{#experiences}}
+      <div class="mb-6">
+        <div class="flex justify-between items-baseline mb-2">
+          <h3 class="font-bold text-gray-800 uppercase">{{position}}</h3>
+          <span class="text-sm text-gray-600">{{#location}}{{location}} | {{/location}}{{start_date}} - {{end_date}}</span>
+        </div>
+        <p class="text-sm text-gray-600 italic mb-2">{{company}}</p>
+        {{#achievements.0}}
+        <ul class="list-disc ml-5 text-gray-700 space-y-1">
+          {{#achievements}}
+          <li>{{.}}</li>
+          {{/achievements}}
+        </ul>
+        {{/achievements.0}}
+      </div>
+      {{/experiences}}
+    </div>
+    {{/experiences.0}}
+
+    {{#skills.0}}
+    <!-- Technical Skills -->
+    <div class="mb-8">
+      <div class="flex items-center mb-6">
+        <div class="flex-1 border-t border-gray-400"></div>
+        <h2 class="px-4 text-sm tracking-widest text-gray-800 uppercase font-semibold">Technical Skills</h2>
+        <div class="flex-1 border-t border-gray-400"></div>
+      </div>
+      <p class="text-gray-700 leading-relaxed">
+        {{#skills}}{{.}}{{^last}} | {{/last}}{{/skills}}
+      </p>
+    </div>
+    {{/skills.0}}
+
+    {{#education.0}}
+    <!-- Education -->
+    <div class="mb-8">
+      <div class="flex items-center mb-6">
+        <div class="flex-1 border-t border-gray-400"></div>
+        <h2 class="px-4 text-sm tracking-widest text-gray-800 uppercase font-semibold">Formation</h2>
+        <div class="flex-1 border-t border-gray-400"></div>
+      </div>
+
+      {{#education}}
+      <div class="mb-6">
+        <div class="flex justify-between items-baseline mb-2">
+          <h3 class="font-bold text-gray-800 uppercase">{{degree}}</h3>
+          <span class="text-sm text-gray-600">{{year}}</span>
+        </div>
+        <p class="text-sm text-gray-600 italic">{{school}}</p>
+      </div>
+      {{/education}}
+    </div>
+    {{/education.0}}
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "supports": {
+    "summary": true,
+    "experiences": true,
+    "education": true,
+    "skills": true,
+    "languages": true,
+    "qualities": true,
+    "social_links": true
+  },
+  "limits": {
+    "experiences": 4,
+    "skills": 12,
+    "achievements_per_experience": 4,
+    "education": 3,
+    "languages": 3
+  },
+  "layout": {
+    "density": "standard"
+  }
+}
